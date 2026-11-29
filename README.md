@@ -9,7 +9,10 @@ Live app: https://stylematch-ai-h9lu.onrender.com/
 Promo video (30 s, 1080p):
 
 
-https://github.com/user-attachments/assets/c893ae7d-c3fb-47a1-8d92-d8373932cfc0
+
+
+https://github.com/user-attachments/assets/94469c1c-6387-4bc0-b0a9-69f165b77ac2
+
 
 
 
