@@ -2,6 +2,8 @@
 ## > **🔒 Note on Source Code:** The source code for this project is kept in a private repository to protect intellectual property, proprietary logic, and production security. Feel free to explore the architecture overview, screenshots, and live demo below!
 StyleMatch AI is a Streamlit app that suggests outfit colours for your complexion. Upload a portrait or pick your skin tone, and the app estimates your undertone, places you in one of 12 colour seasons, scores outfits out of 100, and shows each look on a layered avatar.
 
+### The link to the project website is currently suspended.
+
 Live app: https://stylematch-ai-h9lu.onrender.com/
 
 Promo video (30 s, 1080p):
